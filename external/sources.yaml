@@ -1,0 +1,28 @@
+# External Vocabularies Registry
+#
+# Modes:
+#   - reference: External terms are linked via SKOS mapping properties
+#                (skos:exactMatch, skos:closeMatch, skos:broadMatch, etc.)
+#                using their canonical URI prefix. No local download required.
+#   - pull:      External RDF/SKOS source is fetched and normalized to Turtle in
+#                external/cache/<id>.ttl via `uv run utils/fetch_external.py`
+#                for local validation, SPARQL queries, or Skosmos label lookup.
+
+vocabularies:
+  ddi-summary-statistic-type:
+    title: "DDI Alliance SummaryStatisticType"
+    prefix: "ddi"
+    namespace: "http://rdf-vocabulary.ddialliance.org/cv/SummaryStatisticType/2.1.2/"
+    mode: "pull"
+    url: "https://rdf-vocabulary.ddialliance.org/cv/SummaryStatisticType/2.1.2/SummaryStatisticType.ttl"
+    format: "turtle"
+    license: "CC BY 4.0"
+    notes: "Used for skos:exactMatch / skos:closeMatch crosswalks in statistics.ttl."
+
+  wikidata:
+    title: "Wikidata"
+    prefix: "wikidata"
+    namespace: "https://wikidata.org/wiki/"
+    mode: "reference"
+    license: "CC0 1.0"
+    notes: "Reference-only crosswalks via skos:exactMatch / skos:closeMatch."

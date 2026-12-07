@@ -20,7 +20,7 @@ For the full legal code, see:
 
 ## 2. Software and Scripts
 
-All software, scripts (including those in `scripts/`), CI/CD workflows, and code in this repository are licensed under the **MIT License**:
+All software, scripts (including those in `utils/`), CI/CD workflows, and code in this repository are licensed under the **MIT License**:
 
 ```text
 MIT License

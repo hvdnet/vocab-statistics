@@ -7,6 +7,7 @@
 @prefix ddi: <http://rdf-vocabulary.ddialliance.org/cv/SummaryStatisticType/2.1.2/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 
 # Crosswalks: Concepts may include skos:exactMatch links to Wikidata
 # using the wikidata: prefix above (https://wikidata.org/wiki/).
@@ -35,6 +36,7 @@ stats: a skos:ConceptScheme ;
     dct:description "The descriptive statistics vocabulary provides a controlled set of concepts for describing statistical measures and summary statistics for FAIR data."@en ;
     dct:created "2025-12-20"^^xsd:date ;
     dct:modified "2026-11-15"^^xsd:date ;
+    owl:versionInfo "0.1.0-draft" ;
     skos:hasTopConcept stats:AssociationDependence, stats:CategoricalProfiling, stats:CentralTendency, 
         stats:DerivedRatios, stats:Dispersion, stats:FileLevel, stats:InformationContent, 
         stats:Metadata, stats:MissingnessCompleteness, stats:Outliers, stats:RobustStatistics, 

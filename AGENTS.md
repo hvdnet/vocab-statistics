@@ -13,7 +13,7 @@ HVDNet Vocabularies is developed and maintained by the [High-Value Data Network]
 2. **QSV Vocabulary (`qsv-statistics.ttl`)**: Controlled vocabulary covering statistical measures and data profiling metrics produced by the `qsv stats` and `qsv moarstats` commands from the [QSV Data Wrangling package](https://qsv.dathere.com/), mapped to `statistics.ttl`.
 
 ### Publishing Platform
-Vocabularies are published using a **[Skosmos](https://skosmos.org/)** vocabulary browser server backed by a SPARQL triple store (e.g., Apache Jena Fuseki).
+Vocabularies are published at <https://vocabs.highvaluedata.net> using a **[Skosmos](https://skosmos.org/)** vocabulary browser server backed by a SPARQL triple store (e.g., Apache Jena Fuseki).
 
 ---
 
@@ -35,7 +35,7 @@ Vocabularies are published using a **[Skosmos](https://skosmos.org/)** vocabular
 
 - `statistics.ttl`: Primary descriptive statistics taxonomy.
 - `qsv-statistics.ttl`: QSV command statistics mapped to SKOS concepts.
-- `scripts/`: Validation scripts and SPARQL queries.
+- `utils/`: Validation scripts, external vocabulary fetcher (`fetch_external.py`), and SPARQL queries.
 - `LICENSE`: Dual-license definition (CC BY 4.0 + MIT).
 - `README.md`: Public documentation and vocabulary index.
 - `AGENTS.md`: Agent Intelligence & Project Guidance.

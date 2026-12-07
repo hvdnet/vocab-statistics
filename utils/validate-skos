@@ -1,8 +1,8 @@
 #!/bin/bash
 set -euo pipefail
 
-scripts=$(realpath $(dirname -- "$0"))
-shape=$(realpath "$scripts/../skos.shacl.ttl")
+utils=$(realpath $(dirname -- "$0"))
+shape=$(realpath "$utils/../skos.shacl.ttl")
 severity=all
 report=
 
@@ -64,11 +64,11 @@ fi
 grep -vE '^\s*(#.*)?$' "$file" >/dev/null || die "File contains no RDF statements: $testfile"
 
 if [[ $severity == "warning" ]]; then
-    SEVERITY_FILE="./scripts/checkForWarning.rq"
+    SEVERITY_FILE="./utils/checkForWarning.rq"
 elif [[ $severity == "all" ]]; then
-    SEVERITY_FILE="./scripts/checkForBoth.rq"
+    SEVERITY_FILE="./utils/checkForBoth.rq"
 elif [[ $severity == "violation" ]]; then
-    SEVERITY_FILE="./scripts/checkForViolation.rq"
+    SEVERITY_FILE="./utils/checkForViolation.rq"
 else
     die "Unknown severity: $severity"
 fi
@@ -128,7 +128,7 @@ echo "Checking validation result"
 if [[ "$report" -eq 1 ]]; then
   cat "$result"
 else
-  validationResult="$(docker run --rm -v $(pwd)/scripts/checkForViolation.rq:/rdf/checkForViolation.rq -v $result:/rdf/result.ttl skohub/jena:4.6.1 arq --data /rdf/result.ttl --query /rdf/checkForViolation.rq)"
+  validationResult="$(docker run --rm -v $(pwd)/utils/checkForViolation.rq:/rdf/checkForViolation.rq -v $result:/rdf/result.ttl skohub/jena:4.6.1 arq --data /rdf/result.ttl --query /rdf/checkForViolation.rq)"
 
   lines=$(echo "$validationResult" | wc -l )
 

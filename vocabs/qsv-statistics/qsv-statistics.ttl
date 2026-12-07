@@ -4,6 +4,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix stats: <https://w3id.org/hvdnet/statistics/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 
 qsv: a skos:ConceptScheme ;
     dct:title "QSV Vocabulary [DRAFT]"@en ;
@@ -12,6 +13,7 @@ qsv: a skos:ConceptScheme ;
     dct:source <https://qsv.dathere.com/> ;
     dct:created "2025-12-22"^^xsd:date ;
     dct:modified "2026-11-19"^^xsd:date ;
+    owl:versionInfo "0.1.0-draft" ;
     skos:hasTopConcept qsv:statsCmd, qsv:moarstatsCmd ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .
 qsv:statsCmd a skos:Concept ;

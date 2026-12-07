@@ -8,3 +8,8 @@
 .VolumeIcon.icns
 .com.apple.timemachine.donotpresent
 .fseventsd
+
+# Cached external vocabularies (fetched via utils/fetch_external.py)
+external/cache/*.ttl
+external/cache/*.rdf
+external/cache/*.jsonld
