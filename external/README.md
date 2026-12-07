@@ -19,7 +19,7 @@ This directory manages external vocabularies referenced by or pulled into HVDNet
 
    - Cached files in `external/cache/*.ttl` are gitignored so they do not pollute Git history, while remaining available locally for:
      - Crosswalk target verification
-     - Loading into Apache Jena Fuseki / Skosmos so external concept labels resolve in the UI (see `skosmos-config.ttl`)
+     - Loading into Apache Jena Fuseki / Skosmos so external concept labels resolve in the UI (see `skosmos/config.ttl`)
 
 ## Useful Commands
 

@@ -53,7 +53,7 @@ Additional vocabularies will be added to this collection over time.
 
 ## Publishing & Maintenance
 
-- **Skosmos**: Vocabularies are published at <https://vocabs.highvaluedata.net> using [Skosmos](https://skosmos.org/), configured via [skosmos-config.ttl](./skosmos-config.ttl).
+- **Skosmos**: Vocabularies are published at <https://vocabs.highvaluedata.net> using [Skosmos](https://skosmos.org/), configured via [skosmos/config.ttl](./skosmos/config.ttl) and [skosmos/custom-templates/](./skosmos/custom-templates/).
 - **Versioning**: See [vocabs/README.md](./vocabs/README.md) for SemVer metadata, Git tag, and snapshot conventions.
 - **External Vocabularies**: See [external/README.md](./external/README.md) and [external/sources.yaml](./external/sources.yaml) for referencing or pulling external SKOS/RDF vocabularies.
 

@@ -26,3 +26,13 @@ vocabularies:
     mode: "reference"
     license: "CC0 1.0"
     notes: "Reference-only crosswalks via skos:exactMatch / skos:closeMatch."
+
+  elsst-7:
+    title: "ELSST (European Language Social Science Thesaurus) v7"
+    prefix: "elsst"
+    namespace: "https://elsst.cessda.eu/id/7/"
+    mode: "pull"
+    url: "https://elsst.cessda.eu/id/7/"
+    format: "turtle"
+    license: "CC BY 4.0"
+    notes: "CESSDA ELSST v7 Skosmos endpoint; supports Turtle content negotiation (Accept: text/turtle)."
